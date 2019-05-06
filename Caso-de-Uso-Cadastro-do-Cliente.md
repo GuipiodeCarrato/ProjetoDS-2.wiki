@@ -1,0 +1,1 @@
+# Caso de Solicita Cadastro – Visão Cliente
