@@ -1,4 +1,4 @@
-# Histórico de Versão 
+****# Histórico de Versão 
     Data	        Versão	  Descrição         	 Autores
  05/05/2019	0.1	 Versão Inicial  	  Guilherme Pio
  07/05/2019	0.2	 Versão Inicial    	 Rafael Buso
