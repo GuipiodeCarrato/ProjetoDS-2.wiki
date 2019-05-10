@@ -1,3 +1,8 @@
+# Histórico de Versão
+Data	Versão	Descrição	Autores
+17/04/2018	0.1	Abertura do documento	João Vitor
+
+
 # Especificação de Requisitos de Software 
  
 ## Especificação de Requisitos de Software
