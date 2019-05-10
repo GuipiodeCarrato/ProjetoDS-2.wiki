@@ -1,5 +1,5 @@
 # Grupo 
-Guilherme Pio de Carrato 
+Guilherme Pio de Carrato - Gay
 
 Rafael Buso
 
