@@ -1,6 +1,10 @@
-# Histórico de Versão
-Data	Versão	Descrição	Autores
-17/04/2018	0.1	Abertura do documento	João Vitor
+# Histórico de Versão 
+  Data	        Versão	  Descrição          Autores
+ 05/05/2019	0.1	 Versão Inicial    Guilherme Pio
+  Data	        Versão	  Descrição          Autores
+ 07/05/2019	0.2	 Versão Inicial    Rafael Buso
+  Data	        Versão	  Descrição          Autores
+ 05/05/2019	0.2	 Versão Inicial    Welker Silverio de Campos
 
 
 # Especificação de Requisitos de Software 
