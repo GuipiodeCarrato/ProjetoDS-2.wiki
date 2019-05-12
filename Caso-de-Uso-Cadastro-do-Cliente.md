@@ -27,3 +27,6 @@
 ### Desempenho
 
 ![](https://raw.githubusercontent.com/GuipiodeCarrato/ProjetoDS-2/Guilherme-Pio/imagens/Requi-Desempenho.PNG)
+
+# Diagrama de Sequencia 
+![](https://github.com/GuipiodeCarrato/ProjetoDS-2/blob/Guilherme-Pio/imagens/Aflia%C3%A7%C3%A3o%20do%20Cliente-DiagramDeSequencia.jpg?raw=true)
