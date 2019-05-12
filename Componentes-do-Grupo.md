@@ -1,6 +1,6 @@
 # Grupo 
-Guilherme Pio de Carrato - 41823524
+Guilherme Pio de Carrato - 41823524 cadastro do cliente
 
-Rafael Buso
+Rafael Buso cadastro restaurante
 
-Welker Silverio Campos - 31750771
+Welker Silverio Campos - 31750771 fazer pedido 
